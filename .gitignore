@@ -205,3 +205,46 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project-specific ignores
+# Backup and temporary files
+backups/
+*.backup
+*.tmp
+*.temp
+
+# Application logs
+logs/
+app.log
+*.log
+
+# Docker data
+docker_data/
+data/
+
+# Test artifacts
+test_results/
+test_output/
+
+# IDE specific (uncomment if needed)
+# .vscode/
+# .idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env.local
+.env.production
+.env.staging
+
+# Cache directories
+.cache/
+__pycache__/
+*.pyc
+
+# Coverage reports
+htmlcov/
+.coverage
+.pytest_cache/
