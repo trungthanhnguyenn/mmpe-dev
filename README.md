@@ -172,7 +172,6 @@ This project is licensed under the AGPL-3.0 License - see the [LICENSE](LICENSE)
 If you have any questions or need help:
 - Create an [Issue](https://github.com/pythera-ai/mmpe/issues)
 - Check our [Documentation](https://github.com/pythera-ai/mmpe#readme)
-- Join our community discussions
 
 ## 🙏 Acknowledgments
 
